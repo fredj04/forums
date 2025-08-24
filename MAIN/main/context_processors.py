@@ -1,0 +1,21 @@
+from main.models import Post
+
+def searchFunction(request):
+    search_context = {}
+    posts = Post.objects.all()
+    if "search" in request.GET:
+        query = request.GET.get("q")
+        #filter starts here
+        search_box = request.GET.get("search-box")
+        if search_box == "Description":
+            objects = posts.filter(context__icontains=query)
+        else:
+            objects = posts.filter(title__icontains=query)
+
+        #ends here
+        
+        search_context = {
+            "objects": objects,
+            "query": query,
+        }
+    return search_context

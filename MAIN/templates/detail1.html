@@ -1,0 +1,86 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+
+    <div class="container">
+         <!--Navigation-->
+        <div class="navigate">
+            <span><a href="#"> GNEISS - Forums</a> >> <a href="#">{{post.categories,all}}</a> >> <a href="#">Post</a></span>
+        </div>
+
+        <div class="topic-container">
+            <div class="head">
+                <div class="authors">Author</div>
+                <div class="content">Topic: post's title (Read 1258 Times)</div>
+            </div>
+
+            <div class="body">
+                <div class="authors">
+                    <div class="username"><a href="#">Username</a></div>
+                    <div>Role</div>
+                    <img src="https://cdn.pixabay.com/photo/2018/01/25/16/00/ninja-3106460_1280.png" alt="">
+                    <div> Posts: <u>45</u></div>
+                    <div>Points: <u>5423</u></div>
+                </div>
+
+                <div class="content">
+                    Just a random content of a random post.
+                    <br>To see how it looks.
+                    <br><br>
+                    Nothing else ...
+                    <br><br>
+                    <hr>
+                    Regards Username
+                    <div class="comment">
+                        <button onclick="showComment()">Comment</button>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+
+        <!--Comment input-->
+        <div class="comment-area hide" id="comment-area">
+            <textarea name="comment" id="" placeholder="comment here ..."></textarea>
+            <input type="submit" name="" id="" value="submit">
+        </div>
+
+        <!--Show Comment-->
+        <div class="comments-container">
+            <div class="head">
+                <div class="authors">Author</div>
+                <div class="content">Comments</div>
+            </div>
+
+            <div class="body">
+                <div class="authors">
+                    <div class="AnotherUser"><a href="#">Username</a></div>
+                    <div>Role</div>
+                    <img src="https://cdn.pixabay.com/photo/2018/01/25/16/00/ninja-3106460_1280.png" alt="">
+                    <div> Posts: <u>45</u></div>
+                    <div>Points: <u>5423</u></div>
+                </div>
+
+                <div class="content">
+                    Just a random comment of a random post.
+                    <br>To see how it looks.
+                    <br><br>
+                    Nothing else ...
+                    <br>
+                    <div class="comment">
+                        <button onclick="showReply()">Reply</button>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+
+        <!--Reply input-->
+        <div class="comment-area hide" id="reply-area">
+            <textarea name="comment" id="" placeholder="reply here ..."></textarea>
+            <input type="submit" name="" id="" value="submit">
+        </div>
+
+    </div>
+{% endblock content%}
