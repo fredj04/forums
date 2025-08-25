@@ -1,1 +1,1 @@
-web gunicorn project.wsgi:application --log file -
+web gunicorn MAIN.wsgi:application --log file -
