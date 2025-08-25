@@ -37,6 +37,9 @@ class Category(models.Model):
 
     class Meta:
         verbose_name_plural = "categories"
+
+    class Meta:
+        app_label = 'MAIN.main'
     
     def __str__(self):
         return self.title
