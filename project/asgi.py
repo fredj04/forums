@@ -11,6 +11,9 @@ import os
 
 from django.core.asgi import get_asgi_application
 
+import sys, os
+sys.path.append(os.path.join(os.path.dirname(__file__), 'MAIN'))
+
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'project.settings')
 
 application = get_asgi_application()
